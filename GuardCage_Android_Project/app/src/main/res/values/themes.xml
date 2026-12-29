@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.GuardCage" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">#0369A1</item>
+    </style>
+</resources>
